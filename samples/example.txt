@@ -1,0 +1,10 @@
+Research Copilot Sample Document
+
+This is a minimal text file for quick ingestion tests. It describes a fictional system
+that retrieves document chunks, grounds answers in those chunks, and cites the source
+file name and page number when available.
+
+Key idea: retrieval-augmented generation reduces hallucinations by conditioning the
+language model on evidence spans selected by embedding similarity.
+
+You can upload this file via the Streamlit UI or the /api/documents/upload endpoint.
